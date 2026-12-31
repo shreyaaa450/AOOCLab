@@ -1,0 +1,72 @@
+How JVM Works - JVM Architecture
+
+The Java Virtual Machine (JVM) is an abstract machine that provides the runtime environment for executing Java bytecode. 
+It is a part of the Java Runtime Environment (JRE) and is responsible for loading, verifying, and executing Java class files. 
+The JVM also manages runtime memory and provides services such as garbage collection.
+
+   -  Java source code (.java) is compiled by javac into bytecode (.class).
+   -  The JVM loads and links the required classes before executing them.
+   -  Bytecode can be interpreted or compiled into native machine code by the JIT compiler.
+
+
+Working of JVM (Java Virtual Machine) :
+
+   1. Compilation: Java compiler converts source code (.java) into bytecode (.class).
+   2. Class Loader: Loads bytecode into JVM memory.
+   3. Bytecode Verifier: Checks the correctness and security of bytecode.
+   4. Memory Allocation: JVM allocates memory using Heap, Stack, Method Area and PC Register.
+   5. Execution Engine: Interpreter and JIT compiler execute bytecode by converting it into platform-specific operations.
+   6. Garbage Collector: Automatically removes unreachable objects and reclaims memory.
+   7. Output: The program executes and produces the final result.
+
+Flow:
+Java Source Code → Compiler → Bytecode → Class Loader → Bytecode Verifier → Execution Engine → Output.   
+
+
+Basic Structure of Java Program 
+
+// 1. Documentation Section
+
+package mypackage;       // 2. Package Statement
+
+import java.util.*;      // 3. Import Statement
+
+class Demo {             // 4. Class Declaration
+
+    public static void main(String[] args) {  // 5. Main Method
+
+        int a = 10;      // 6. Variable Declaration
+
+        System.out.println(a);  // 7. Executable Statement
+
+    }
+}
+
+
+Explanation  :
+
+   1. Documentation Section: Contains comments describing the program.
+   2. Package Statement: Specifies the package to which the class belongs.
+   3. Import Statement: Imports predefined classes and interfaces.
+   4. Class Declaration: Defines the class using the class keyword.
+   5. Main Method: Entry point of a standard Java application.
+   6. Variable Declaration: Declares variables used in the program.
+   7. Executable Statement: Contains instructions to perform operations.
+
+
+Structure Diagram :
+
+
+        Documentation Section (Optional)
+          
+        Package Statement (Optional)
+
+        Import Statement (Optional)
+
+        Class Declaration
+
+        Main Method
+
+        Variable Declaration
+
+        Executable Statements
